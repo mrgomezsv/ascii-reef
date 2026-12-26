@@ -5,6 +5,12 @@
 
 # ASCII Reef
 
+> **This is a fork with a Windows version.** [mrgomezsv](https://github.com/mrgomezsv)
+> maintains the Windows screen saver and its installer, in [windows/](windows/README.md).
+> ASCII Reef itself, the scenes and everything else here, is by
+> [a0s](https://github.com/a0s/ascii-reef); the Windows version is not an official release
+> of that project. Both are free and open source under the [MIT License](LICENSE).
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![macOS 13+](https://img.shields.io/badge/macOS-13%2B-blue)
 ![Linux x86-64](https://img.shields.io/badge/Linux-x86--64-blue)
@@ -450,7 +456,8 @@ own screen saver; anywhere else an idle daemon can run `ascii-reef
 the terminal version runs wherever there is a terminal with 24-bit colour.
 
 **Is there a Windows version?**
-No. There is none here and none is planned for now.
+In this fork, yes: a screen saver for 64-bit Windows 10 and 11, see
+[windows/README.md](windows/README.md). The original project has none.
 
 **Can I make a scene of my own?**
 Yes. A scene is a habitat in `common/Engine`, as `Reef.swift`,

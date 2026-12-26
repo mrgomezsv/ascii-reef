@@ -15,6 +15,7 @@ scene works everywhere in the release that brings it.
 | `macos/` | The screen saver bundle, its Metal renderer, the options window, the tools. | Anything Apple. |
 | `terminal/` | The scenes in a terminal with 24-bit colour: Linux, a Raspberry Pi, a Mac. | Foundation and libc. |
 | `linux/` | The Linux desktop: the settings window (GTK 4) and, to come, the full-screen saver. | GTK 4, Cairo, OpenGL. |
+| `windows/` | The Windows screen saver and its installer: the site's engine in a WebView2 window. | .NET Framework 4, WebView2. |
 | `web/` | The site: the scenes compiled to WebAssembly and drawn on the page. | The Swift standard library and WASI's C library; in the page, WebGL 2. |
 
 Front-ends never hold what a scene does or what an option means. If two
